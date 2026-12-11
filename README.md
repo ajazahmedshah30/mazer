@@ -1,136 +1,116 @@
-<h1 align="center">Mazer Dashboard</h1>
+# ShopPulse Admin
 
-![Mazer Screenshot](https://user-images.githubusercontent.com/45036724/167523601-9d20fb17-1989-488f-b619-cb53c0db8898.png)
+For this project, I customized the open-source [Mazer admin template](https://github.com/zuramai/mazer) into a small e-commerce dashboard called **ShopPulse**. I changed the theme and navigation, added Dashboard, Orders, and Products pages, and connected those pages to store data.
 
-<p align="center">Mazer is an Admin Dashboard Template that can help you develop faster. Made with Bootstrap 5. No jQuery dependency.</p>
-<div align="center">
+Mazer is built with Bootstrap 5 and is licensed under MIT. The original README is available in [README_MAZER.md](README_MAZER.md).
 
-[![All Contributors](https://img.shields.io/github/contributors/zuramai/mazer)](https://github.com/zuramai/mazer/graphs/contributors)
-![GitHub last commit](https://img.shields.io/github/last-commit/zuramai/mazer.svg)
-![GitHub code size in bytes](https://img.shields.io/github/languages/code-size/zuramai/mazer)
-[![License](https://img.shields.io/github/license/zuramai/mazer.svg)](LICENSE)
+## Run the project
 
-</div>
+You’ll need Node.js 18 or newer and npm.
 
-<p align="center">
-	<a href="http://zuramai.github.io/mazer/demo">Demo Page</a>&nbsp;&nbsp;&nbsp;
-	<a href="http://zuramai.github.io/mazer/docs">Documentation Page</a>&nbsp;&nbsp;&nbsp;
-	<a href="https://github.com/zuramai/mazer/blob/main/README_INDONESIAN.md">Indonesian README</a>&nbsp;&nbsp;&nbsp;
-</p>
-
-
-## Installation
-
-### Using a ready-made built (recommended)
-
-Download the latest release from the [releases page](https://github.com/zuramai/mazer/releases "releases page").
-Open the index HTML file and explore the source code.
-
-### Building yourself
-
-1. Clone the repository 
-```sh
-git clone https://github.com/zuramai/mazer
-```
-
-2. Install dependencies
-```sh
-yarn install
-# OR
+```bash
+git clone https://github.com/ajazahmedshah30/mazer.git
+cd mazer
+git checkout feature/custom-dashboard
 npm install
-```
-
-3. Run it locally
-```sh
 npm run dev
 ```
 
-4. Open `http://localhost:5173` in your browser
+Vite will show the local address in the terminal (usually http://localhost:5173).
 
-### Building with Docker
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the site into `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run api` | Start the local mock API on port 3001 |
 
-- Clone the repository `git clone https://github.com/zuramai/mazer`
-- Make sure you have Docker installed and run:
-    - `docker build -t mazer-frontend .`
-    - `docker run -it -d -p 5173:80 --name mazer mazer-frontend`
-    - Open `http://localhost:5173`
-### Using CDN 
-Simple example using CDN from [jsdelivr.net](https://www.jsdelivr.com/).
+### Use the mock API
 
-```html
-<!DOCTYPE html>
-<html lang="en">
+The dashboard uses the local JSON file by default. To try the mock API, start it in one terminal and Vite in another:
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - Mazer Admin Dashboard</title>
-
-    <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/compiled/svg/favicon.svg" type="image/x-icon">
-
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/compiled/css/app.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/compiled/css/app-dark.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/compiled/css/iconly.css">
-</head>
-
-<body>
-    <script src="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/static/js/initTheme.js"></script>
-    <!-- Start content here -->
-
-    <!-- End content -->
-    <script src="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/static/js/components/dark.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/extensions/perfect-scrollbar/perfect-scrollbar.min.js"></script>
-
-    <script src="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/compiled/js/app.js"></script>
-
-    <!-- Need: Apexcharts -->
-    <script src="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/extensions/apexcharts/apexcharts.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/static/js/pages/dashboard.js"></script>
-</body>
-
-</html>
+```bash
+npm run api
+npm run dev
 ```
 
-#### CDN Prefix
+Then add `?source=api` to a page URL, for example:
 
-You can use the url with a prefix like this:
 ```
-https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo
-```
-
-A simple example:
-```
-https://cdn.jsdelivr.net/gh/zuramai/mazer@docs/demo/assets/compiled/css/app.css
+http://localhost:5173/orders.html?source=api
 ```
 
-## Community Mazer-based open sources
+In API mode, changing an order’s status is saved by json-server to the sample data file. In the default JSON mode, a status change lasts only until the page is reloaded.
 
-- [CodeIgniter 4](https://github.com/irsyadulibad/mazer-codeigniter) by [@irsyadulibad](https://github.com/irsyadulibad)
-- [Laravel Mazer Starter](https://github.com/billalxcode/laravel-mazer-starter) by [@billalxcode](https://github.com/billalxcode)
-- [Nuxt](https://github.com/fzn0x/mazer-nuxt) by [@fzn0x](https://github.com/fzn0x)
-- [React JS Component Library](https://github.com/fachryansyah/react-mazer-ui) by [@fachryansyah](https://github.com/fachryansyah/)
-- [Adonisjs 5](https://github.com/afman42/mazer-adonisjs) by [@afman42](https://github.com/afman42/)
-- [Django](https://github.com/bimbims125/mazer-django) by [@bimbims125](https://github.com/bimbims125/)
-- [Flask](https://github.com/antheiz/mazer-flask) by [@antheiz](https://github.com/antheiz/)
-- [Symfony 6.3 (Mazer 2.1.0)](https://github.com/TheoD02/mazer-symfony-6.3/tree/mazer-2.1.0) by [@theod02](ttps://github.com/TheoD02)
-- [Spring-Thymeleaf](https://github.com/deyhay-enterprise/spring-project-mazer-template) by [@hi-rullah](https://github.com/hi-rullah)
-- [Ruby on Rails](https://github.com/noesya/mazer-rails) by [@noesya](https://github.com/noesya)
-- [Yii2](https://github.com/anovsiradj/yii2-theme-mazer) by [@anovsiradj](https://github.com/anovsiradj)
-- [Next JS](https://github.com/dipras/next-mazer) by [@dipras](https://github.com/dipras)
-- Did you make in another framework or tools? Open up Pull Requests and put yours here! 😃
+The `.npmrc` file contains two settings that help install this project with current npm versions: `legacy-peer-deps=true` works around a Vite peer dependency mismatch in an existing plugin, and `ignore-scripts=true` skips an install script that expects Husky to be installed.
 
-## Contributing
+## What I changed
 
-Please follow [Contributing Guide](./CONTRIBUTING.md) before contributing.
+### Theme and navigation
 
-## License
+- Changed Mazer’s blue theme to teal (`#0f7c70`) and updated the related light and dark theme colours.
+- Added a ShopPulse logo, favicon, footer, and top bar.
+- Added a **Store** section to the sidebar for Dashboard, Orders, and Products. The existing Mazer pages remain under **Mazer UI Kit**.
+- Kept the existing Mazer layout and added a header block so the new store pages can use their own top bar.
 
-Mazer is under [MIT License](./LICENSE).
+### Dashboard
 
-## Author
+The dashboard displays four KPIs, a revenue and orders chart with 3, 6, and 12 month views, a sales-by-category chart, top products, low-stock items, and recent orders. The charts update when the light or dark theme changes.
 
-Mazer is created by <a href="https://saugi.me">Saugi</a>.
+### Orders
 
-## Sponsors
+The Orders page has status filters, search, sortable columns, pagination, and a details modal. It also supports changing an order’s status, exporting the current results to CSV, and opening an order from a direct link.
 
-![zuramai's sponsors](https://raw.githubusercontent.com/zuramai/static/main/sponsors.svg)
+### Products
+
+The Products page has category filters, search by name or SKU, six sorting options, and a responsive product card grid with ratings and stock levels.
+
+The store pages show loading placeholders while the data is being fetched. They also have error and empty states.
+
+## Data and code structure
+
+The sample store data is in `src/assets/static/data/data.json`. It includes store settings, products, customers, orders, monthly sales, and sales by category. The names and sales figures are fictional.
+
+The pages use the same data service:
+
+```
+data.json or json-server
+        ↓
+      api.js
+        ↓
+  dashboard.js  → index.html
+  orders.js     → orders.html
+  products.js   → products.html
+```
+
+The main files for the new pages are:
+
+| File | What it does |
+| --- | --- |
+| `src/assets/js/shop/config.js` | Chooses the JSON file or mock API |
+| `src/assets/js/shop/api.js` | Fetches and prepares the store data |
+| `src/assets/js/shop/format.js` | Formats dates, numbers, and currency |
+| `src/assets/js/shop/ui.js` | Shared interface helpers, alerts, and theme colours |
+| `src/assets/js/shop/dashboard.js` | Renders the dashboard |
+| `src/assets/js/shop/orders.js` | Handles order search, filters, sorting, pagination, modal, and CSV export |
+| `src/assets/js/shop/products.js` | Handles product filters, search, sorting, and cards |
+| `src/assets/scss/pages/_shop.scss` | Styles for the ShopPulse pages |
+
+Orders refer to customers and products by ID. The data service joins those records and calculates order totals for the interface. Currency and date formatting use the store’s `currency` and `locale` settings.
+
+The layout uses Bootstrap’s responsive grid and table classes. I also added labels for controls and status updates, and the pages support keyboard-friendly buttons and reduced-motion preferences.
+
+## Build
+
+To create a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+The build output goes into `dist/`. The original Mazer pages are still included in the project.
+
+## Credits
+
+Mazer is an open-source admin dashboard template by [zuramai](https://github.com/zuramai). Its MIT license and existing copyright notices are included with the project.

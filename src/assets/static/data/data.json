@@ -1,0 +1,1575 @@
+{
+  "store": {
+    "name": "ShopPulse",
+    "currency": "USD",
+    "locale": "en-US",
+    "updatedAt": "2026-12-10T18:30:00Z"
+  },
+  "admin": {
+    "name": "Sara Malik",
+    "role": "Store Manager",
+    "email": "sara@shoppulse.example",
+    "avatar": "assets/static/images/faces/3.jpg"
+  },
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "icon": "cpu"
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "icon": "bag"
+    },
+    {
+      "id": "home",
+      "name": "Home & Kitchen",
+      "icon": "house-door"
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Outdoors",
+      "icon": "bicycle"
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "icon": "book"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "SP-ELE-001",
+      "name": "Wireless Earbuds Pro",
+      "category": "electronics",
+      "price": 79,
+      "stock": 0,
+      "sold": 491,
+      "rating": 4.6
+    },
+    {
+      "id": 2,
+      "sku": "SP-ELE-002",
+      "name": "Smart Watch S2",
+      "category": "electronics",
+      "price": 149,
+      "stock": 25,
+      "sold": 363,
+      "rating": 3.9
+    },
+    {
+      "id": 3,
+      "sku": "SP-ELE-003",
+      "name": "4K Action Camera",
+      "category": "electronics",
+      "price": 219,
+      "stock": 140,
+      "sold": 481,
+      "rating": 4.3
+    },
+    {
+      "id": 4,
+      "sku": "SP-ELE-004",
+      "name": "Bluetooth Speaker Mini",
+      "category": "electronics",
+      "price": 45,
+      "stock": 25,
+      "sold": 132,
+      "rating": 4.7
+    },
+    {
+      "id": 5,
+      "sku": "SP-ELE-005",
+      "name": "USB-C Fast Charger",
+      "category": "electronics",
+      "price": 25,
+      "stock": 56,
+      "sold": 429,
+      "rating": 3.9
+    },
+    {
+      "id": 6,
+      "sku": "SP-FAS-006",
+      "name": "Classic Denim Jacket",
+      "category": "fashion",
+      "price": 69,
+      "stock": 18,
+      "sold": 202,
+      "rating": 4.1
+    },
+    {
+      "id": 7,
+      "sku": "SP-FAS-007",
+      "name": "Leather Sneakers",
+      "category": "fashion",
+      "price": 89,
+      "stock": 4,
+      "sold": 735,
+      "rating": 4.3
+    },
+    {
+      "id": 8,
+      "sku": "SP-FAS-008",
+      "name": "Cotton Crew T-Shirt",
+      "category": "fashion",
+      "price": 19,
+      "stock": 210,
+      "sold": 674,
+      "rating": 3.7
+    },
+    {
+      "id": 9,
+      "sku": "SP-FAS-009",
+      "name": "Wool Scarf",
+      "category": "fashion",
+      "price": 29,
+      "stock": 120,
+      "sold": 152,
+      "rating": 4.8
+    },
+    {
+      "id": 10,
+      "sku": "SP-FAS-010",
+      "name": "Canvas Backpack",
+      "category": "fashion",
+      "price": 55,
+      "stock": 90,
+      "sold": 446,
+      "rating": 4.2
+    },
+    {
+      "id": 11,
+      "sku": "SP-HOM-011",
+      "name": "Ceramic Pour-Over Set",
+      "category": "home",
+      "price": 39,
+      "stock": 18,
+      "sold": 50,
+      "rating": 3.6
+    },
+    {
+      "id": 12,
+      "sku": "SP-HOM-012",
+      "name": "Cast Iron Skillet",
+      "category": "home",
+      "price": 49,
+      "stock": 140,
+      "sold": 828,
+      "rating": 4.7
+    },
+    {
+      "id": 13,
+      "sku": "SP-HOM-013",
+      "name": "LED Desk Lamp",
+      "category": "home",
+      "price": 35,
+      "stock": 150,
+      "sold": 702,
+      "rating": 4.5
+    },
+    {
+      "id": 14,
+      "sku": "SP-HOM-014",
+      "name": "Bamboo Cutting Board",
+      "category": "home",
+      "price": 22,
+      "stock": 40,
+      "sold": 363,
+      "rating": 4
+    },
+    {
+      "id": 15,
+      "sku": "SP-HOM-015",
+      "name": "Air Fryer 4L",
+      "category": "home",
+      "price": 99,
+      "stock": 40,
+      "sold": 591,
+      "rating": 4.1
+    },
+    {
+      "id": 16,
+      "sku": "SP-SPO-016",
+      "name": "Yoga Mat Plus",
+      "category": "sports",
+      "price": 32,
+      "stock": 0,
+      "sold": 495,
+      "rating": 3.8
+    },
+    {
+      "id": 17,
+      "sku": "SP-SPO-017",
+      "name": "Adjustable Dumbbells",
+      "category": "sports",
+      "price": 179,
+      "stock": 90,
+      "sold": 323,
+      "rating": 3.9
+    },
+    {
+      "id": 18,
+      "sku": "SP-SPO-018",
+      "name": "Trail Running Shoes",
+      "category": "sports",
+      "price": 119,
+      "stock": 4,
+      "sold": 889,
+      "rating": 4.4
+    },
+    {
+      "id": 19,
+      "sku": "SP-SPO-019",
+      "name": "Insulated Bottle 1L",
+      "category": "sports",
+      "price": 24,
+      "stock": 4,
+      "sold": 895,
+      "rating": 4.2
+    },
+    {
+      "id": 20,
+      "sku": "SP-BOO-020",
+      "name": "The Clean Coder",
+      "category": "books",
+      "price": 28,
+      "stock": 48,
+      "sold": 200,
+      "rating": 4.4
+    },
+    {
+      "id": 21,
+      "sku": "SP-BOO-021",
+      "name": "Designing Data Apps",
+      "category": "books",
+      "price": 42,
+      "stock": 140,
+      "sold": 203,
+      "rating": 4.6
+    },
+    {
+      "id": 22,
+      "sku": "SP-BOO-022",
+      "name": "Atomic Routines",
+      "category": "books",
+      "price": 18,
+      "stock": 64,
+      "sold": 417,
+      "rating": 4.6
+    },
+    {
+      "id": 23,
+      "sku": "SP-BOO-023",
+      "name": "Frontend Patterns",
+      "category": "books",
+      "price": 36,
+      "stock": 7,
+      "sold": 738,
+      "rating": 4.7
+    },
+    {
+      "id": 24,
+      "sku": "SP-BOO-024",
+      "name": "The Pragmatic Path",
+      "category": "books",
+      "price": 31,
+      "stock": 4,
+      "sold": 65,
+      "rating": 3.8
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Amara Okafor",
+      "email": "amara@example.com",
+      "city": "Lagos",
+      "avatar": "assets/static/images/faces/1.jpg",
+      "joined": "2025-08-11"
+    },
+    {
+      "id": 2,
+      "name": "Liam Chen",
+      "email": "liam@example.com",
+      "city": "Singapore",
+      "avatar": "assets/static/images/faces/2.jpg",
+      "joined": "2025-03-15"
+    },
+    {
+      "id": 3,
+      "name": "Sofia Rossi",
+      "email": "sofia@example.com",
+      "city": "Milan",
+      "avatar": "assets/static/images/faces/3.jpg",
+      "joined": "2025-07-03"
+    },
+    {
+      "id": 4,
+      "name": "Noah Williams",
+      "email": "noah@example.com",
+      "city": "Austin",
+      "avatar": "assets/static/images/faces/4.jpg",
+      "joined": "2025-12-10"
+    },
+    {
+      "id": 5,
+      "name": "Priya Nair",
+      "email": "priya@example.com",
+      "city": "Bengaluru",
+      "avatar": "assets/static/images/faces/5.jpg",
+      "joined": "2025-10-08"
+    },
+    {
+      "id": 6,
+      "name": "Lucas Silva",
+      "email": "lucas@example.com",
+      "city": "São Paulo",
+      "avatar": "assets/static/images/faces/6.jpg",
+      "joined": "2025-08-26"
+    },
+    {
+      "id": 7,
+      "name": "Hana Sato",
+      "email": "hana@example.com",
+      "city": "Osaka",
+      "avatar": "assets/static/images/faces/7.jpg",
+      "joined": "2025-06-13"
+    },
+    {
+      "id": 8,
+      "name": "Omar Haddad",
+      "email": "omar@example.com",
+      "city": "Dubai",
+      "avatar": "assets/static/images/faces/8.jpg",
+      "joined": "2025-12-14"
+    },
+    {
+      "id": 9,
+      "name": "Emma Johansson",
+      "email": "emma@example.com",
+      "city": "Stockholm",
+      "avatar": "assets/static/images/faces/1.jpg",
+      "joined": "2025-12-09"
+    },
+    {
+      "id": 10,
+      "name": "Diego Ramírez",
+      "email": "diego@example.com",
+      "city": "Mexico City",
+      "avatar": "assets/static/images/faces/2.jpg",
+      "joined": "2025-10-25"
+    },
+    {
+      "id": 11,
+      "name": "Fatima Zahra",
+      "email": "fatima@example.com",
+      "city": "Casablanca",
+      "avatar": "assets/static/images/faces/3.jpg",
+      "joined": "2025-09-16"
+    },
+    {
+      "id": 12,
+      "name": "Ethan Brooks",
+      "email": "ethan@example.com",
+      "city": "Toronto",
+      "avatar": "assets/static/images/faces/4.jpg",
+      "joined": "2025-10-15"
+    },
+    {
+      "id": 13,
+      "name": "Mei Lin",
+      "email": "mei@example.com",
+      "city": "Taipei",
+      "avatar": "assets/static/images/faces/5.jpg",
+      "joined": "2025-04-10"
+    },
+    {
+      "id": 14,
+      "name": "Yusuf Demir",
+      "email": "yusuf@example.com",
+      "city": "Istanbul",
+      "avatar": "assets/static/images/faces/6.jpg",
+      "joined": "2025-04-13"
+    },
+    {
+      "id": 15,
+      "name": "Chloe Martin",
+      "email": "chloe@example.com",
+      "city": "Lyon",
+      "avatar": "assets/static/images/faces/7.jpg",
+      "joined": "2025-07-19"
+    },
+    {
+      "id": 16,
+      "name": "Arjun Mehta",
+      "email": "arjun@example.com",
+      "city": "Mumbai",
+      "avatar": "assets/static/images/faces/8.jpg",
+      "joined": "2025-01-14"
+    }
+  ],
+  "orders": [
+    {
+      "id": "SP-10460",
+      "customerId": 8,
+      "date": "2026-12-10",
+      "status": "processing",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 17,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10459",
+      "customerId": 1,
+      "date": "2026-12-09",
+      "status": "pending",
+      "payment": "Cash on delivery",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 6,
+          "qty": 2
+        },
+        {
+          "productId": 18,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10458",
+      "customerId": 10,
+      "date": "2026-12-08",
+      "status": "pending",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 4,
+          "qty": 3
+        },
+        {
+          "productId": 10,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10457",
+      "customerId": 11,
+      "date": "2026-12-07",
+      "status": "shipped",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 5,
+          "qty": 1
+        },
+        {
+          "productId": 24,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10456",
+      "customerId": 16,
+      "date": "2026-12-02",
+      "status": "pending",
+      "payment": "PayPal",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10455",
+      "customerId": 6,
+      "date": "2026-12-01",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 2
+        },
+        {
+          "productId": 10,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10454",
+      "customerId": 4,
+      "date": "2026-11-29",
+      "status": "cancelled",
+      "payment": "Cash on delivery",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 9,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10453",
+      "customerId": 14,
+      "date": "2026-11-21",
+      "status": "cancelled",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 13,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10452",
+      "customerId": 6,
+      "date": "2026-11-25",
+      "status": "delivered",
+      "payment": "PayPal",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 22,
+          "qty": 1
+        },
+        {
+          "productId": 17,
+          "qty": 3
+        },
+        {
+          "productId": 24,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10451",
+      "customerId": 4,
+      "date": "2026-11-23",
+      "status": "shipped",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 20,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10450",
+      "customerId": 8,
+      "date": "2026-11-13",
+      "status": "delivered",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 11,
+          "qty": 2
+        },
+        {
+          "productId": 23,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10449",
+      "customerId": 8,
+      "date": "2026-11-20",
+      "status": "processing",
+      "payment": "PayPal",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 9,
+          "qty": 2
+        },
+        {
+          "productId": 6,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10448",
+      "customerId": 16,
+      "date": "2026-11-18",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 4,
+          "qty": 3
+        },
+        {
+          "productId": 6,
+          "qty": 1
+        },
+        {
+          "productId": 12,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10447",
+      "customerId": 15,
+      "date": "2026-11-16",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 9,
+          "qty": 2
+        },
+        {
+          "productId": 21,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10446",
+      "customerId": 6,
+      "date": "2026-11-27",
+      "status": "cancelled",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 1,
+          "qty": 2
+        },
+        {
+          "productId": 16,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10445",
+      "customerId": 11,
+      "date": "2026-11-13",
+      "status": "processing",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 1,
+          "qty": 1
+        },
+        {
+          "productId": 12,
+          "qty": 2
+        },
+        {
+          "productId": 10,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10444",
+      "customerId": 16,
+      "date": "2026-10-27",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 24,
+          "qty": 2
+        },
+        {
+          "productId": 3,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10443",
+      "customerId": 15,
+      "date": "2026-10-25",
+      "status": "pending",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 1
+        },
+        {
+          "productId": 23,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10442",
+      "customerId": 7,
+      "date": "2026-11-07",
+      "status": "pending",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10441",
+      "customerId": 11,
+      "date": "2026-11-05",
+      "status": "delivered",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 15,
+          "qty": 2
+        },
+        {
+          "productId": 20,
+          "qty": 3
+        },
+        {
+          "productId": 7,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10440",
+      "customerId": 3,
+      "date": "2026-11-04",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 15,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10439",
+      "customerId": 12,
+      "date": "2026-10-14",
+      "status": "cancelled",
+      "payment": "PayPal",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 3,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10438",
+      "customerId": 5,
+      "date": "2026-10-11",
+      "status": "pending",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 4,
+          "qty": 1
+        },
+        {
+          "productId": 10,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10437",
+      "customerId": 5,
+      "date": "2026-10-08",
+      "status": "pending",
+      "payment": "Card",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 3,
+          "qty": 3
+        },
+        {
+          "productId": 14,
+          "qty": 2
+        },
+        {
+          "productId": 19,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10436",
+      "customerId": 10,
+      "date": "2026-10-27",
+      "status": "delivered",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 10,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10435",
+      "customerId": 7,
+      "date": "2026-10-26",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 9,
+          "qty": 3
+        },
+        {
+          "productId": 19,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10434",
+      "customerId": 9,
+      "date": "2026-10-24",
+      "status": "delivered",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 23,
+          "qty": 3
+        },
+        {
+          "productId": 16,
+          "qty": 2
+        },
+        {
+          "productId": 1,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10433",
+      "customerId": 15,
+      "date": "2026-10-22",
+      "status": "pending",
+      "payment": "UPI",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 4,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10432",
+      "customerId": 11,
+      "date": "2026-10-20",
+      "status": "delivered",
+      "payment": "Card",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 14,
+          "qty": 2
+        },
+        {
+          "productId": 6,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10431",
+      "customerId": 13,
+      "date": "2026-10-18",
+      "status": "cancelled",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 23,
+          "qty": 3
+        },
+        {
+          "productId": 9,
+          "qty": 1
+        },
+        {
+          "productId": 7,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10430",
+      "customerId": 13,
+      "date": "2026-11-13",
+      "status": "processing",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10429",
+      "customerId": 6,
+      "date": "2026-10-15",
+      "status": "refunded",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 1,
+          "qty": 2
+        },
+        {
+          "productId": 9,
+          "qty": 3
+        },
+        {
+          "productId": 15,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10428",
+      "customerId": 14,
+      "date": "2026-10-13",
+      "status": "pending",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 2,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10427",
+      "customerId": 15,
+      "date": "2026-11-10",
+      "status": "shipped",
+      "payment": "PayPal",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 7,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10426",
+      "customerId": 9,
+      "date": "2026-11-09",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 6,
+          "qty": 3
+        },
+        {
+          "productId": 14,
+          "qty": 1
+        },
+        {
+          "productId": 1,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10425",
+      "customerId": 4,
+      "date": "2026-09-06",
+      "status": "refunded",
+      "payment": "Cash on delivery",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 20,
+          "qty": 2
+        },
+        {
+          "productId": 7,
+          "qty": 1
+        },
+        {
+          "productId": 2,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10424",
+      "customerId": 16,
+      "date": "2026-09-03",
+      "status": "delivered",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 18,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10423",
+      "customerId": 3,
+      "date": "2026-09-01",
+      "status": "shipped",
+      "payment": "Cash on delivery",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 20,
+          "qty": 3
+        },
+        {
+          "productId": 24,
+          "qty": 1
+        },
+        {
+          "productId": 10,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10422",
+      "customerId": 6,
+      "date": "2026-11-05",
+      "status": "pending",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 22,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10421",
+      "customerId": 8,
+      "date": "2026-09-30",
+      "status": "delivered",
+      "payment": "UPI",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10420",
+      "customerId": 14,
+      "date": "2026-09-29",
+      "status": "shipped",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 2
+        },
+        {
+          "productId": 10,
+          "qty": 3
+        },
+        {
+          "productId": 15,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10419",
+      "customerId": 14,
+      "date": "2026-08-21",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 20,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10418",
+      "customerId": 12,
+      "date": "2026-08-18",
+      "status": "processing",
+      "payment": "Card",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 3
+        },
+        {
+          "productId": 7,
+          "qty": 2
+        },
+        {
+          "productId": 20,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10417",
+      "customerId": 12,
+      "date": "2026-08-15",
+      "status": "refunded",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 6,
+          "qty": 2
+        },
+        {
+          "productId": 5,
+          "qty": 2
+        },
+        {
+          "productId": 12,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10416",
+      "customerId": 4,
+      "date": "2026-08-13",
+      "status": "processing",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 11,
+          "qty": 2
+        },
+        {
+          "productId": 12,
+          "qty": 3
+        },
+        {
+          "productId": 18,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10415",
+      "customerId": 2,
+      "date": "2026-09-20",
+      "status": "cancelled",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 7,
+          "qty": 2
+        },
+        {
+          "productId": 5,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10414",
+      "customerId": 5,
+      "date": "2026-08-07",
+      "status": "delivered",
+      "payment": "Cash on delivery",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 5,
+          "qty": 2
+        },
+        {
+          "productId": 3,
+          "qty": 3
+        },
+        {
+          "productId": 4,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10413",
+      "customerId": 3,
+      "date": "2026-10-28",
+      "status": "delivered",
+      "payment": "Cash on delivery",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 8,
+          "qty": 3
+        },
+        {
+          "productId": 10,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10412",
+      "customerId": 8,
+      "date": "2026-08-02",
+      "status": "pending",
+      "payment": "PayPal",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 16,
+          "qty": 2
+        },
+        {
+          "productId": 18,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10411",
+      "customerId": 12,
+      "date": "2026-09-12",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 2,
+          "qty": 2
+        },
+        {
+          "productId": 21,
+          "qty": 3
+        },
+        {
+          "productId": 13,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10410",
+      "customerId": 12,
+      "date": "2026-07-28",
+      "status": "shipped",
+      "payment": "UPI",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 7,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10409",
+      "customerId": 1,
+      "date": "2026-07-25",
+      "status": "pending",
+      "payment": "PayPal",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 22,
+          "qty": 2
+        },
+        {
+          "productId": 19,
+          "qty": 1
+        },
+        {
+          "productId": 18,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10408",
+      "customerId": 12,
+      "date": "2026-10-24",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 21,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10407",
+      "customerId": 15,
+      "date": "2026-09-05",
+      "status": "cancelled",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 18,
+          "qty": 2
+        },
+        {
+          "productId": 3,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10406",
+      "customerId": 11,
+      "date": "2026-10-22",
+      "status": "pending",
+      "payment": "PayPal",
+      "shipping": 5,
+      "items": [
+        {
+          "productId": 18,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10405",
+      "customerId": 10,
+      "date": "2026-07-14",
+      "status": "refunded",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 15,
+          "qty": 1
+        },
+        {
+          "productId": 19,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "SP-10404",
+      "customerId": 13,
+      "date": "2026-07-11",
+      "status": "refunded",
+      "payment": "UPI",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 23,
+          "qty": 1
+        },
+        {
+          "productId": 5,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "SP-10403",
+      "customerId": 1,
+      "date": "2026-07-09",
+      "status": "refunded",
+      "payment": "Card",
+      "shipping": 9,
+      "items": [
+        {
+          "productId": 1,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10402",
+      "customerId": 15,
+      "date": "2026-07-06",
+      "status": "processing",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 2,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "SP-10401",
+      "customerId": 6,
+      "date": "2026-07-03",
+      "status": "shipped",
+      "payment": "Card",
+      "shipping": 0,
+      "items": [
+        {
+          "productId": 19,
+          "qty": 3
+        },
+        {
+          "productId": 3,
+          "qty": 2
+        }
+      ]
+    }
+  ],
+  "monthlySales": [
+    {
+      "month": "2026-01",
+      "orders": 383,
+      "revenue": 26738,
+      "newCustomers": 86
+    },
+    {
+      "month": "2026-02",
+      "orders": 464,
+      "revenue": 28804,
+      "newCustomers": 129
+    },
+    {
+      "month": "2026-03",
+      "orders": 473,
+      "revenue": 31319,
+      "newCustomers": 108
+    },
+    {
+      "month": "2026-04",
+      "orders": 514,
+      "revenue": 33901,
+      "newCustomers": 120
+    },
+    {
+      "month": "2026-05",
+      "orders": 557,
+      "revenue": 37655,
+      "newCustomers": 144
+    },
+    {
+      "month": "2026-06",
+      "orders": 541,
+      "revenue": 36798,
+      "newCustomers": 123
+    },
+    {
+      "month": "2026-07",
+      "orders": 560,
+      "revenue": 35265,
+      "newCustomers": 153
+    },
+    {
+      "month": "2026-08",
+      "orders": 596,
+      "revenue": 39994,
+      "newCustomers": 157
+    },
+    {
+      "month": "2026-09",
+      "orders": 635,
+      "revenue": 41697,
+      "newCustomers": 154
+    },
+    {
+      "month": "2026-10",
+      "orders": 640,
+      "revenue": 43118,
+      "newCustomers": 149
+    },
+    {
+      "month": "2026-11",
+      "orders": 939,
+      "revenue": 63135,
+      "newCustomers": 253
+    },
+    {
+      "month": "2026-12",
+      "orders": 718,
+      "revenue": 51102,
+      "newCustomers": 189
+    }
+  ],
+  "salesByCategory": [
+    {
+      "category": "electronics",
+      "revenue": 178420
+    },
+    {
+      "category": "fashion",
+      "revenue": 112686
+    },
+    {
+      "category": "home",
+      "revenue": 84515
+    },
+    {
+      "category": "sports",
+      "revenue": 56343
+    },
+    {
+      "category": "books",
+      "revenue": 37562
+    }
+  ]
+}

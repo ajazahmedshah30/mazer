@@ -1,0 +1,130 @@
+// ShopPulse – styles for the data-driven dashboard components.
+// Only Bootstrap CSS variables are used, so every rule works in light and dark mode.
+
+// ---- Top bar (shop pages) -----------------------------------------------
+.shop-topbar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+
+    .topbar-title { margin: 0; }
+    .topbar-user img { width: 40px; height: 40px; object-fit: cover; }
+}
+
+// ---- KPI cards ------------------------------------------------------------
+.kpi-card {
+    .card-body { padding: 1.4rem 1.5rem; }
+    .kpi-label { font-size: .85rem; margin-bottom: .25rem; }
+    .kpi-value { font-size: 1.5rem; font-weight: 800; margin-bottom: .35rem; color: var(--bs-heading-color); }
+    .stats-icon { float: none; flex-shrink: 0; }
+}
+
+.trend {
+    display: inline-flex;
+    align-items: center;
+    gap: .2rem;
+    font-size: .78rem;
+    font-weight: 700;
+    padding: .15rem .5rem;
+    border-radius: 2rem;
+
+    &.up   { color: var(--bs-success-text-emphasis); background: var(--bs-success-bg-subtle); }
+    &.down { color: var(--bs-danger-text-emphasis);  background: var(--bs-danger-bg-subtle); }
+}
+
+// Extra icon colours. Extra specificity so the dark theme's `.stats-icon { background: black }` can't win.
+.kpi-card .stats-icon.teal { background-color: #2bb5a0; }
+.kpi-card .stats-icon.amber { background-color: #f2a93b; }
+
+// ---- Loading skeleton -----------------------------------------------------
+.skeleton {
+    display: block;
+    min-height: 1rem;
+    border-radius: .375rem;
+    background: linear-gradient(90deg,
+        var(--bs-secondary-bg) 25%,
+        var(--bs-tertiary-bg) 50%,
+        var(--bs-secondary-bg) 75%);
+    background-size: 200% 100%;
+    animation: shop-shimmer 1.2s infinite linear;
+}
+
+@keyframes shop-shimmer {
+    from { background-position: 200% 0; }
+    to   { background-position: -200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skeleton { animation: none; }
+}
+
+// ---- Tables ---------------------------------------------------------------
+.table-clickable tbody tr { cursor: pointer; }
+
+.th-sort {
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    font-weight: 700;
+    color: inherit;
+    white-space: nowrap;
+
+    .bi { opacity: .35; font-size: .8em; }
+    &.active .bi { opacity: 1; color: var(--bs-primary); }
+}
+
+.avatar-xs img { width: 28px; height: 28px; }
+
+// ---- Status filter pills --------------------------------------------------
+.status-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: thin;
+
+    .nav-link { white-space: nowrap; }
+    .badge { font-size: .7rem; }
+}
+
+// ---- Product cards --------------------------------------------------------
+.product-card {
+    height: 100%;
+    transition: transform .15s ease, box-shadow .15s ease;
+
+    &:hover { transform: translateY(-3px); box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .08); }
+
+    .product-thumb {
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: .5rem;
+        font-size: 2.75rem;
+        color: var(--bs-primary);
+        background: var(--bs-primary-bg-subtle);
+    }
+
+    .product-name { font-size: 1rem; min-height: 2.4em; }
+    .rating { color: #f2a93b; font-size: .85rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-card { transition: none; &:hover { transform: none; } }
+}
+
+// ---- Misc -----------------------------------------------------------------
+.list-low-stock .list-group-item { background: transparent; }
+
+.empty-state {
+    padding: 2.5rem 1rem;
+    text-align: center;
+    color: var(--bs-secondary-color);
+    .bi { font-size: 2rem; display: block; margin-bottom: .5rem; }
+}
+
+// Inline sidebar logo: text follows the heading colour (works in dark mode)
+.shop-logo { color: var(--bs-heading-color); font-family: inherit; display: inline-flex; }
+.sidebar-wrapper .sidebar-header .logo .shop-logo svg { height: 32px; width: auto; }
+
+.min-w-0 { min-width: 0; }

@@ -1,0 +1,27 @@
+{# Top bar for the ShopPulse pages. The user block is filled from data.json by shop/topbar.js #}
+<header class="shop-topbar">
+    <a href="#" class="burger-btn d-block d-xl-none" aria-label="Open menu">
+        <i class="bi bi-justify fs-3"></i>
+    </a>
+    <div class="me-auto">
+        <h3 class="topbar-title">{{ title }}</h3>
+        <p class="text-muted mb-0 small" id="topbar-subtitle">{{ subtitle }}</p>
+    </div>
+    <div class="dropdown">
+        <button class="btn d-flex align-items-center gap-2 topbar-user p-1" type="button"
+            data-bs-toggle="dropdown" aria-expanded="false" aria-label="Account menu">
+            <span class="text-end d-none d-sm-block lh-sm">
+                <span class="d-block fw-bold text-body-emphasis" id="admin-name"><span class="skeleton" style="width:90px"></span></span>
+                <small class="text-muted" id="admin-role"></small>
+            </span>
+            <img id="admin-avatar" class="rounded-circle" src="assets/static/images/faces/1.jpg" alt="">
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+            <li><h6 class="dropdown-header" id="admin-email"></h6></li>
+            <li><a class="dropdown-item" href="account-profile.html"><i class="bi bi-person me-2"></i>Profile</a></li>
+            <li><a class="dropdown-item" href="account-security.html"><i class="bi bi-shield-lock me-2"></i>Security</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="auth-login.html"><i class="bi bi-box-arrow-right me-2"></i>Log out</a></li>
+        </ul>
+    </div>
+</header>

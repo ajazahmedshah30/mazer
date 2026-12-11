@@ -1,0 +1,56 @@
+{% set title = 'Products' %}
+{% set subtitle = 'Loading store data…' %}
+{% set filename = 'products.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block header %}
+{% include 'src/partials/shop-topbar.html' %}
+{% endblock %}
+
+{% block content %}
+<div class="page-content" id="products-page">
+    <section class="card">
+        <div class="card-body">
+            <div class="row g-2 align-items-center">
+                <div class="col-12 col-lg">
+                    <div class="d-flex flex-wrap gap-2" id="category-filter" role="group" aria-label="Filter by category"></div>
+                </div>
+                <div class="col-12 col-sm-7 col-lg-4">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="bi bi-search"></i></span>
+                        <input type="search" class="form-control" id="product-search" placeholder="Search name or SKU" aria-label="Search products">
+                    </div>
+                </div>
+                <div class="col-12 col-sm-5 col-lg-auto">
+                    <select class="form-select" id="product-sort" aria-label="Sort products">
+                        <option value="popular">Best selling</option>
+                        <option value="revenue">Highest revenue</option>
+                        <option value="price-asc">Price: low to high</option>
+                        <option value="price-desc">Price: high to low</option>
+                        <option value="rating">Top rated</option>
+                        <option value="stock">Lowest stock</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <p class="text-muted small" id="product-count" aria-live="polite"></p>
+
+    <section class="row g-3" id="product-grid">
+        {% for i in range(8) %}
+        <div class="col-12 col-sm-6 col-lg-4 col-xxl-3">
+            <div class="card product-card mb-0"><div class="card-body">
+                <span class="skeleton mb-3" style="height:120px"></span>
+                <span class="skeleton mb-2"></span><span class="skeleton" style="width:50%"></span>
+            </div></div>
+        </div>
+        {% endfor %}
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script src="assets/js/shop/products.js" type="module"></script>
+{% endblock %}
